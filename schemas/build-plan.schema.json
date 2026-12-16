@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "work_item_id",
+    "summary",
+    "scope",
+    "assumptions",
+    "impacted_components",
+    "tasks",
+    "risks",
+    "open_questions",
+    "sources"
+  ],
+  "properties": {
+    "work_item_id": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "object"
+    },
+    "assumptions": {
+      "type": "array"
+    },
+    "impacted_components": {
+      "type": "array"
+    },
+    "tasks": {
+      "type": "array"
+    },
+    "risks": {
+      "type": "array"
+    },
+    "open_questions": {
+      "type": "array"
+    },
+    "sources": {
+      "type": "array"
+    }
+  }
+}
