@@ -1,0 +1,2 @@
+# Operations
+Use Node.js 20+ and npm 10+. Keep secrets in an approved secret manager. Log correlation IDs, source IDs, model/provider metadata, stage transitions, approval identity, and test artifact references. Define retention, redaction, retry, timeout, rate-limit, and incident procedures before production use. Monitor retrieval quality, schema validity, test reliability, and human override rates.
