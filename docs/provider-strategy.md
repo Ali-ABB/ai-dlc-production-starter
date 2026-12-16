@@ -1,0 +1,2 @@
+# Provider strategy
+Keep a single shared core and separate provider adapters. ChatGPT integrations may use Apps and MCP; Claude integrations may use MCP and Agent Skills; GitHub Copilot can use MCP plus repository instructions and agent customization. Verify current platform capabilities before implementing each adapter. Avoid provider-specific types in domain contracts.
