@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "run_id",
+    "work_item_id",
+    "commit_sha",
+    "environment",
+    "started_at",
+    "status",
+    "tests"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "work_item_id": {
+      "type": "string"
+    },
+    "commit_sha": {
+      "type": "string"
+    },
+    "environment": {
+      "type": "string"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "failed",
+        "blocked",
+        "tool_error"
+      ]
+    },
+    "tests": {
+      "type": "array"
+    }
+  }
+}
